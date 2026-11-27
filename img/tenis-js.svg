@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Marcador de tenis</title>
+  <desc id="description">Vista previa de una tabla con los marcadores de dos jugadores</desc>
+  <rect width="640" height="360" fill="#111816"/>
+  <rect x="35" y="35" width="570" height="290" rx="8" fill="#f5f1e8" stroke="#c5a45e" stroke-width="3"/>
+  <text x="320" y="82" fill="#111816" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle">Marcador de tenis</text>
+  <rect x="70" y="112" width="500" height="52" rx="4" fill="#d7d0bd"/>
+  <text x="105" y="145" fill="#111816" font-family="Arial, sans-serif" font-size="18" font-weight="700">Jugador</text>
+  <text x="310" y="145" fill="#111816" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Set 1</text>
+  <text x="390" y="145" fill="#111816" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Set 2</text>
+  <text x="470" y="145" fill="#111816" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Set 3</text>
+  <text x="530" y="145" fill="#111816" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Pts</text>
+  <rect x="70" y="164" width="500" height="54" fill="#ffffff"/>
+  <text x="105" y="198" fill="#111816" font-family="Arial, sans-serif" font-size="18">Jugador 1</text>
+  <text x="530" y="198" fill="#111816" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <rect x="70" y="218" width="500" height="54" fill="#efede6"/>
+  <text x="105" y="252" fill="#111816" font-family="Arial, sans-serif" font-size="18">Jugador 2</text>
+  <text x="530" y="252" fill="#111816" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <rect x="70" y="286" width="500" height="18" rx="9" fill="#57b6a5"/>
+</svg>
